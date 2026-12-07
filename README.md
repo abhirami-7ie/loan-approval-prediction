@@ -54,11 +54,11 @@ Recall (weighted average): 0.94
 
 Confusion matrix (13,885 test records)
 
-# Actual \ Predicted	  0	       1
+Actual \ Predicted....0........1
 
-# 0	                    6,441	   584
+0.....................6,441....584
 
-# 1                   	304	     6,556
+1.....................4.........6,556
 
 
 ✨ Features and Highlights
