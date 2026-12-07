@@ -57,6 +57,7 @@ Confusion matrix (13,885 test records)
 Actual \ Predicted	  0	       1
 
 0	                    6,441	   584
+
 1                   	304	     6,556
 
 
